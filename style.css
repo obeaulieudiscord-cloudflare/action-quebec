@@ -12,6 +12,13 @@
     --grey: #687789;
     --light: #f3f5f7;
     --border: #e2e7ec;
+
+    /* Couleurs des départements */
+    --sq: #596B45;
+    --spvm: #1D3557;
+    --sim: #C62828;
+    --urgences-sante: #D65A91;
+    --transport-quebec: #F28C28;
 }
 
 * {
@@ -408,49 +415,49 @@ button {
     line-height: 1;
 }
 
-/* Couleurs des départements */
+/* COULEURS DES DÉPARTEMENTS */
 
 .logo-sq {
-    color: #244c76;
+    color: var(--sq);
 }
 
 .logo-spvm {
-    color: #344f70;
+    color: var(--spvm);
     font-size: 25px;
 }
 
 .logo-sim {
-    color: #a34c39;
+    color: var(--sim);
 }
 
 .logo-us {
-    color: #347d9b;
+    color: var(--urgences-sante);
 }
 
 .logo-tq {
-    color: #F28C28;
+    color: var(--transport-quebec);
 }
 
-/* Banderoles supérieures */
+/* BANDEROLES SUPÉRIEURES */
 
 .department-card:has(.logo-sq) {
-    border-top-color: #244c76;
+    border-top-color: var(--sq);
 }
 
 .department-card:has(.logo-spvm) {
-    border-top-color: #344f70;
+    border-top-color: var(--spvm);
 }
 
 .department-card:has(.logo-sim) {
-    border-top-color: #a34c39;
+    border-top-color: var(--sim);
 }
 
 .department-card:has(.logo-us) {
-    border-top-color: #347d9b;
+    border-top-color: var(--urgences-sante);
 }
 
 .department-card:has(.logo-tq) {
-    border-top-color: #F28C28;
+    border-top-color: var(--transport-quebec);
     background: linear-gradient(
         145deg,
         #ffffff 65%,
@@ -498,7 +505,7 @@ button {
 }
 
 .department-card:has(.logo-tq) .card-link span {
-    color: #F28C28;
+    color: var(--transport-quebec);
 }
 
 .department-card:has(.logo-tq):hover {
