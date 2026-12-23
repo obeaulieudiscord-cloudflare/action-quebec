@@ -1,31 +1,38 @@
-
-// =========================================
-// ACTION QUÉBEC — SCRIPT PRINCIPAL
-// =========================================
+cat > script.js <<'EOF'
+// ACTION QUÉBEC — Navigation mobile
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-// Ouvrir et fermer le menu sur téléphone
-if (menuToggle && navLinks) {
-    menuToggle.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
+function closeMenu() {
+  if (!menuToggle || !navLinks) return;
 
-        const menuIsOpen = navLinks.classList.contains("active");
-
-        menuToggle.textContent = menuIsOpen ? "✕" : "☰";
-        menuToggle.setAttribute(
-            "aria-label",
-            menuIsOpen ? "Fermer le menu" : "Ouvrir le menu"
-        );
-    });
-
-    // Fermer le menu après avoir cliqué sur un lien
-    navLinks.querySelectorAll("a").forEach((link) => {
-        link.addEventListener("click", () => {
-            navLinks.classList.remove("active");
-            menuToggle.textContent = "☰";
-            menuToggle.setAttribute("aria-label", "Ouvrir le menu");
-        });
-    });
+  navLinks.classList.remove("active");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "Ouvrir le menu");
 }
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("active");
+
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Fermer le menu" : "Ouvrir le menu"
+    );
+  });
+
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", closeMenu);
+  });
+
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape") closeMenu();
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 760) closeMenu();
+  });
+}
+EOF

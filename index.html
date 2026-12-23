@@ -1,349 +1,186 @@
-
+cat > index.html <<'EOF'
 <!DOCTYPE html>
 <html lang="fr-CA">
 <head>
-    <link rel="icon" type="image/png" href="/favicon.png">
-    <meta name="google-site-verification" content="UNYwGX0lwRKuqqo4OMbxjfuiy1GCt7sdk6Bpahvueco" />
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#152F52">
-    <meta name="description" content="Action Québec, une communauté québécoise de jeu de rôle réaliste sur Emergency Response: Liberty County.">
-    <title>Action Québec</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152F52">
+  <meta name="description" content="Action Québec, une communauté québécoise de jeu de rôle réaliste sur Emergency Response: Liberty County.">
+  <meta name="google-site-verification" content="UNYwGX0lwRKuqqo4OMbxjfuiy1GCt7sdk6Bpahvueco">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Action Québec</title>
 </head>
-
 <body>
-
-<header class="header">
-    <nav class="navbar">
-        <a href="#accueil" class="brand">ACTION <strong>QUÉBEC</strong></a>
-
-        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
-            ☰
-        </button>
-
-        <div class="nav-links" id="navLinks">
-            <a href="#accueil">Accueil</a>
-            <a href="#apropos">À propos</a>
-            <a href="#departements">Départements</a>
-            <a href="#actualites">Actualités</a>
-            <a href="#recrutement">Recrutement</a>
-            <a href="#faq">FAQ</a>
-            <a href="https://discord.gg/NjFtgrnjKZ" class="nav-button" target="_blank" rel="noopener noreferrer">Discord ↗</a>
-        </div>
-    </nav>
+<header class="site-header">
+  <nav class="navbar" aria-label="Navigation principale">
+    <a class="brand" href="#accueil">
+      <img src="logo-action-quebec.png" alt="Logo Action Québec">
+      <span>ACTION <strong>QUÉBEC</strong></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#accueil">Accueil</a>
+      <a href="#apropos">À propos</a>
+      <a href="#departements">Départements</a>
+      <a href="#actualites">Actualités</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="https://discord.gg/NjFtgrnjKZ" target="_blank">Rejoindre Discord ↗</a>
+    </div>
+  </nav>
 </header>
 
 <main>
-
-    <!-- ACCUEIL -->
-
-    <section class="hero" id="accueil">
-        <div class="hero-background"></div>
-        <div class="hero-content">
-            <span class="eyebrow">SERVEUR QUÉBÉCOIS · EMERGENCY RESPONSE: LIBERTY COUNTY</span>
-
-            <h1>AU CŒUR DE<br><span>L'ACTION.</span></h1>
-
-            <p>
-                Découvrez Action Québec, une communauté de jeu de rôle
-                où réalisme, collaboration et immersion se rencontrent.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="https://discord.gg/NjFtgrnjKZ" class="button button-white" target="_blank" rel="noopener noreferrer">
-                    Rejoindre la communauté <span>↗</span>
-                </a>
-                <a href="#apropos" class="button button-outline">
-                    Découvrir Action Québec
-                </a>
-            </div>
+  <section class="hero" id="accueil">
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="eyebrow">COMMUNAUTÉ QUÉBÉCOISE · ROBLOX ER:LC</span>
+        <h1>AU CŒUR DE<br><em>L’ACTION.</em></h1>
+        <p>Une expérience de jeu de rôle québécoise où le réalisme, la collaboration et l’immersion sont au centre de chaque scène.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="https://discord.gg/NjFtgrnjKZ" target="_blank">Rejoindre la communauté ↗</a>
+          <a class="button button-ghost" href="#apropos">Découvrir Action Québec</a>
         </div>
+      </div>
+      <div class="hero-mark">
+        <img src="logo-action-quebec.png" alt="Emblème Action Québec">
+      </div>
+    </div>
+    <div class="hero-foot">
+      <span>UNE COMMUNAUTÉ · UNE PASSION · UNE EXPÉRIENCE</span>
+      <span>EMERGENCY RESPONSE: LIBERTY COUNTY</span>
+    </div>
+  </section>
 
-        <div class="hero-bottom">
-            <span>UNE EXPÉRIENCE DE JEU DE RÔLE QUÉBÉCOISE</span>
-            <span>ROBLOX · ER:LC</span>
-        </div>
-    </section>
+  <section class="intro section" id="apropos">
+    <div>
+      <span class="section-label">BIENVENUE CHEZ ACTION QUÉBEC</span>
+      <h2>PLUS QU’UN SERVEUR.<br><span>UNE COMMUNAUTÉ.</span></h2>
+    </div>
+    <div class="intro-copy">
+      <p>Action Québec est une communauté québécoise consacrée au jeu de rôle réaliste sur <strong>Emergency Response: Liberty County</strong>.</p>
+      <p>Nous réunissons des joueurs qui souhaitent évoluer dans un environnement structuré, immersif et dynamique. Chaque service, chaque intervention et chaque interaction contribuent à bâtir une expérience collective.</p>
+      <a class="inline-link" href="https://discord.gg/NjFtgrnjKZ" target="_blank">Découvrir notre communauté →</a>
+    </div>
+  </section>
 
+  <section class="values">
+    <article><span class="value-no">01</span><div><h3>Réalisme</h3><p>Des scènes cohérentes et immersives.</p></div></article>
+    <article><span class="value-no">02</span><div><h3>Collaboration</h3><p>Des services qui travaillent ensemble.</p></div></article>
+    <article><span class="value-no">03</span><div><h3>Communauté</h3><p>Un environnement respectueux et organisé.</p></div></article>
+  </section>
 
-    <!-- INTRODUCTION -->
+  <section class="section departments" id="departements">
+    <div class="section-heading">
+      <div><span class="section-label">NOTRE ORGANISATION</span><h2>LES DÉPARTEMENTS</h2><p>Découvrez les services qui composent Action Québec.</p></div>
+      <span class="section-count">01 — 05</span>
+    </div>
+    <div class="department-grid">
+      <article class="department-card dept-sq">
+        <div class="dept-symbol">SQ</div><span class="dept-type">SERVICE POLICIER</span>
+        <h3>Sûreté du Québec</h3><p>Un service policier voué à la sécurité, à la prévention et aux interventions sur le territoire.</p>
+      </article>
+      <article class="department-card dept-spvm">
+        <div class="dept-symbol">SPVM</div><span class="dept-type">SERVICE POLICIER</span>
+        <h3>Service de police de Montréal</h3><p>Un service axé sur la sécurité publique et les interventions policières en milieu urbain.</p>
+      </article>
+      <article class="department-card dept-sim">
+        <div class="dept-symbol">SIM</div><span class="dept-type">SERVICE INCENDIE</span>
+        <h3>Service incendie de Montréal</h3><p>Des équipes qui répondent aux incendies, aux urgences et aux situations spécialisées.</p>
+      </article>
+      <article class="department-card dept-us">
+        <div class="dept-symbol">U-S</div><span class="dept-type">SERVICES PRÉHOSPITALIERS</span>
+        <h3>Urgences-santé</h3><p>Des équipes préhospitalières qui offrent des soins et du transport aux personnes qui en ont besoin.</p>
+      </article>
+      <article class="department-card dept-tq">
+        <div class="dept-symbol">TQ</div><span class="dept-type">TRANSPORTS</span>
+        <h3>Transports Québec</h3><p>Un service consacré à la sécurité routière, à la circulation et au réseau de transport.</p>
+      </article>
+    </div>
+  </section>
 
-    <section class="intro section" id="apropos">
-        <div class="intro-heading">
-            <span class="section-label">BIENVENUE CHEZ ACTION QUÉBEC</span>
-            <h2>PLUS QU'UN SERVEUR.<br><span>UNE COMMUNAUTÉ.</span></h2>
-        </div>
+  <section class="section news" id="actualites">
+    <div class="section-heading">
+      <div><span class="section-label">RESTEZ INFORMÉS</span><h2>ACTUALITÉS</h2><p>Les nouvelles, annonces et activités de notre communauté.</p></div>
+      <span class="section-count">INFORMATIONS</span>
+    </div>
+    <div class="news-panel">
+      <div class="news-stamp">AQ</div>
+      <div class="news-copy">
+        <span class="news-kicker">COMMUNICATIONS OFFICIELLES</span>
+        <h3>Les annonces d’Action Québec</h3>
+        <p>Les nouveautés et les communications importantes sont publiées sur notre serveur Discord. Rejoignez-nous pour ne rien manquer.</p>
+        <a class="inline-link" href="https://discord.gg/NjFtgrnjKZ" target="_blank">Consulter notre Discord ↗</a>
+      </div>
+    </div>
+  </section>
 
-        <div class="intro-text">
-            <p>
-                Action Québec est un serveur québécois consacré au jeu de rôle
-                réaliste sur Emergency Response: Liberty County.
-            </p>
+  <section class="join-section" id="rejoindre">
+    <div class="join-inner">
+      <div class="join-heading">
+        <span class="section-label">COMMENT NOUS REJOINDRE ?</span>
+        <h2>FAITES PARTIE<br><em>DE L’ACTION.</em></h2>
+        <p>Quelques étapes simples pour découvrir Action Québec et participer à notre communauté.</p>
+      </div>
+      <div class="join-steps">
+        <article><span>01</span><div><h3>Rejoignez notre Discord</h3><p>Accédez à notre serveur communautaire à l’aide du lien officiel.</p></div></article>
+        <article><span>02</span><div><h3>Consultez les informations</h3><p>Prenez connaissance des règles, des annonces et du fonctionnement du serveur.</p></div></article>
+        <article><span>03</span><div><h3>Préparez-vous à jouer</h3><p>Suivez les indications de la communauté pour participer aux sessions de jeu de rôle.</p></div></article>
+        <a class="button button-light" href="https://discord.gg/NjFtgrnjKZ" target="_blank">Accéder au Discord ↗</a>
+      </div>
+    </div>
+  </section>
 
-            <p>
-                Notre communauté rassemble des joueurs qui souhaitent
-                participer à un univers structuré, immersif et dynamique,
-                dans lequel chaque intervention et chaque interaction
-                contribuent à l'expérience collective.
-            </p>
+  <section class="section gallery" id="galerie">
+    <div class="section-heading">
+      <div><span class="section-label">NOTRE UNIVERS</span><h2>EN IMAGES</h2><p>Quelques aperçus de la vie au sein d’Action Québec.</p></div>
+      <span class="section-count">GALERIE</span>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-slot" aria-label="Emplacement photo 1"></div>
+      <div class="gallery-slot" aria-label="Emplacement photo 2"></div>
+      <div class="gallery-slot" aria-label="Emplacement photo 3"></div>
+    </div>
+    <p class="gallery-note">De nouvelles images seront ajoutées progressivement.</p>
+  </section>
 
-            <a href="https://discord.gg/NjFtgrnjKZ" class="text-link" target="_blank" rel="noopener noreferrer">
-                Découvrir notre communauté <span>→</span>
-            </a>
-        </div>
-    </section>
+  <section class="section faq" id="faq">
+    <div class="section-heading">
+      <div><span class="section-label">VOUS AVEZ DES QUESTIONS ?</span><h2>FOIRE AUX QUESTIONS</h2><p>Quelques renseignements pour commencer.</p></div>
+    </div>
+    <div class="faq-list">
+      <details><summary>Qu’est-ce qu’Action Québec ?</summary><p>Action Québec est une communauté québécoise de jeu de rôle sur Emergency Response: Liberty County, sur Roblox.</p></details>
+      <details><summary>Comment rejoindre le serveur ?</summary><p>Utilisez le lien Discord officiel présent sur ce site, puis consultez les informations d’accueil.</p></details>
+      <details><summary>Quels départements sont présents ?</summary><p>La Sûreté du Québec, le SPVM, le Service incendie de Montréal, Urgences-santé et Transports Québec.</p></details>
+      <details><summary>Où trouver les annonces et les informations ?</summary><p>Les communications officielles et les informations à jour sont diffusées sur notre serveur Discord.</p></details>
+    </div>
+  </section>
 
-
-    <!-- BANDEAU VALEURS -->
-
-    <section class="values">
-        <div class="value-item">
-            <span class="value-number">01</span>
-            <div>
-                <h3>Réalisme</h3>
-                <p>Une expérience de jeu de rôle immersive.</p>
-            </div>
-        </div>
-
-        <div class="value-item">
-            <span class="value-number">02</span>
-            <div>
-                <h3>Collaboration</h3>
-                <p>Des services qui travaillent ensemble.</p>
-            </div>
-        </div>
-
-        <div class="value-item">
-            <span class="value-number">03</span>
-            <div>
-                <h3>Communauté</h3>
-                <p>Un environnement accueillant et organisé.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- DÉPARTEMENTS -->
-
-    <section class="departments section" id="departements">
-        <div class="section-top">
-            <div>
-                <span class="section-label">NOTRE ORGANISATION</span>
-                <h2>LES DÉPARTEMENTS</h2>
-                <p>Découvrez les différents services présents au sein d'Action Québec.</p>
-            </div>
-            <span class="section-index">01 — 05</span>
-        </div>
-
-        <div class="department-grid">
-
-            <article class="department-card">
-                <div class="department-logo logo-sq">SQ</div>
-                <span class="department-category">SERVICE POLICIER</span>
-                <h3>Sûreté du Québec</h3>
-                <p>
-                    Un service policier chargé de veiller à la sécurité,
-                    d'intervenir et de protéger la population dans notre univers.
-                </p>
-                <a href="https://discord.gg/NjFtgrnjKZ" target="_blank" rel="noopener noreferrer" class="card-link">En savoir plus <span>→</span></a>
-            </article>
-
-            <article class="department-card">
-                <div class="department-logo logo-spvm">SPVM</div>
-                <span class="department-category">SERVICE POLICIER</span>
-                <h3>Service de police de Montréal</h3>
-                <p>
-                    Un service dédié à la sécurité publique et aux interventions
-                    policières en milieu urbain.
-                </p>
-                <a href="https://discord.gg/NjFtgrnjKZ" target="_blank" rel="noopener noreferrer" class="card-link">En savoir plus <span>→</span></a>
-            </article>
-
-            <article class="department-card">
-                <div class="department-logo logo-sim">SIM</div>
-                <span class="department-category">SERVICE INCENDIE</span>
-                <h3>Service incendie de Montréal</h3>
-                <p>
-                    Des équipes qui répondent aux incendies, aux urgences
-                    et aux situations nécessitant leur expertise.
-                </p>
-                <a href="https://discord.gg/NjFtgrnjKZ" target="_blank" rel="noopener noreferrer" class="card-link">En savoir plus <span>→</span></a>
-            </article>
-
-            <article class="department-card">
-                <div class="department-logo logo-us">U-S</div>
-                <span class="department-category">SERVICES PRÉHOSPITALIERS</span>
-                <h3>Urgences-santé</h3>
-                <p>
-                    Des équipes préhospitalières qui assurent les soins
-                    et le transport des personnes nécessitant une assistance.
-                </p>
-                <a href="https://discord.gg/NjFtgrnjKZ" target="_blank" rel="noopener noreferrer" class="card-link">En savoir plus <span>→</span></a>
-            </article>
-
-            <article class="department-card">
-                <div class="department-logo logo-tq">TQ</div>
-                <span class="department-category">TRANSPORTS</span>
-                <h3>Transports Québec</h3>
-                <p>
-                    Un service consacré à la sécurité routière,
-                    à la circulation et au réseau de transport.
-                </p>
-                <a href="https://discord.gg/NjFtgrnjKZ" target="_blank" rel="noopener noreferrer" class="card-link">En savoir plus <span>→</span></a>
-            </article>
-
-        </div>
-    </section>
-
-
-    <!-- ACTUALITÉS -->
-
-    <section class="news section" id="actualites">
-        <div class="section-top">
-            <div>
-                <span class="section-label">RESTEZ INFORMÉS</span>
-                <h2>ACTUALITÉS</h2>
-                <p>Les nouveautés et les annonces de notre communauté.</p>
-            </div>
-            <span class="section-index">INFORMATIONS</span>
-        </div>
-
-        <div class="news-placeholder">
-            <div class="news-icon">AQ</div>
-            <div>
-                <span class="department-category">ACTUALITÉS OFFICIELLES</span>
-                <h3>Suivez les annonces d'Action Québec</h3>
-                <p>
-                    Retrouvez les nouveautés, les événements et les
-                    communications officielles sur notre serveur Discord.
-                </p>
-                <a href="https://discord.gg/NjFtgrnjKZ" target="_blank" rel="noopener noreferrer" class="card-link">Consulter notre Discord <span>↗</span></a>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- RECRUTEMENT -->
-
-    <section class="recruitment section" id="recrutement">
-        <div class="recruitment-content">
-            <span class="section-label">JOIGNEZ-VOUS À NOUS</span>
-            <h2>CONSTRUISEZ<br><span>L'EXPÉRIENCE.</span></h2>
-            <p>
-                Vous souhaitez vous impliquer dans notre communauté
-                ou découvrir les possibilités offertes par nos départements ?
-                Venez nous rencontrer.
-            </p>
-            <a href="https://discord.gg/NjFtgrnjKZ" class="button button-white" target="_blank" rel="noopener noreferrer">
-                Découvrir les possibilités <span>↗</span>
-            </a>
-        </div>
-    </section>
-
-
-    <!-- GALERIE -->
-
-    <section class="gallery section" id="galerie">
-        <div class="section-top">
-            <div>
-                <span class="section-label">NOTRE UNIVERS</span>
-                <h2>EN IMAGES</h2>
-                <p>Un aperçu de l'expérience Action Québec.</p>
-            </div>
-            <span class="section-index">GALERIE</span>
-        </div>
-
-        <div class="gallery-grid">
-            <div class="gallery-item gallery-one">
-                <span>INTERVENTIONS</span>
-            </div>
-            <div class="gallery-item gallery-two">
-                <span>VIE DE SERVICE</span>
-            </div>
-            <div class="gallery-item gallery-three">
-                <span>COMMUNAUTÉ</span>
-            </div>
-        </div>
-        <p class="gallery-note">
-            Les images officielles de notre communauté seront ajoutées ici.
-        </p>
-    </section>
-
-
-    <!-- FAQ -->
-
-    <section class="faq section" id="faq">
-        <div class="section-top">
-            <div>
-                <span class="section-label">VOUS AVEZ DES QUESTIONS ?</span>
-                <h2>FOIRE AUX QUESTIONS</h2>
-                <p>Quelques renseignements pour commencer.</p>
-            </div>
-        </div>
-
-        <div class="faq-list">
-            <details>
-                <summary>Qu'est-ce qu'Action Québec ?</summary>
-                <p>Action Québec est une communauté québécoise de jeu de rôle sur Emergency Response: Liberty County, sur Roblox.</p>
-            </details>
-
-            <details>
-                <summary>Comment rejoindre le serveur ?</summary>
-                <p>Vous pouvez rejoindre notre communauté en utilisant le lien Discord disponible sur ce site.</p>
-            </details>
-
-            <details>
-                <summary>Quels départements sont disponibles ?</summary>
-                <p>La Sûreté du Québec, le SPVM, le Service incendie de Montréal, Urgences-santé et Transports Québec.</p>
-            </details>
-
-            <details>
-                <summary>Comment obtenir plus d'informations sur le recrutement ?</summary>
-                <p>Rejoignez notre Discord pour consulter les informations et les possibilités de recrutement.</p>
-            </details>
-        </div>
-    </section>
-
-
-    <!-- DISCORD -->
-
-    <section class="discord-section">
-        <span class="section-label">ACTION QUÉBEC VOUS ATTEND</span>
-        <h2>PRÊT À EN FAIRE PARTIE ?</h2>
-        <p>Rejoignez notre communauté et prenez part à l'aventure.</p>
-        <a href="https://discord.gg/NjFtgrnjKZ" class="button button-white" target="_blank" rel="noopener noreferrer">
-            Rejoindre le Discord <span>↗</span>
-        </a>
-    </section>
-
+  <section class="discord-banner">
+    <span class="section-label">ACTION QUÉBEC VOUS ATTEND</span>
+    <h2>PRÊT À EN FAIRE PARTIE ?</h2>
+    <p>Rejoignez notre communauté et prenez part à l’expérience.</p>
+    <a class="button button-light" href="https://discord.gg/NjFtgrnjKZ" target="_blank">Rejoindre le Discord ↗</a>
+  </section>
 </main>
 
-
-<!-- PIED DE PAGE -->
-
 <footer class="footer">
-    <div class="footer-main">
-        <div>
-            <a href="#accueil" class="brand footer-brand">ACTION <strong>QUÉBEC</strong></a>
-            <p>Une communauté québécoise de jeu de rôle sur ER:LC.</p>
-        </div>
-
-        <div class="footer-links">
-            <a href="#apropos">À propos</a>
-            <a href="#departements">Départements</a>
-            <a href="#actualites">Actualités</a>
-            <a href="#faq">FAQ</a>
-            <a href="https://discord.gg/NjFtgrnjKZ" target="_blank" rel="noopener noreferrer">Discord ↗</a>
-        </div>
+  <div class="footer-main">
+    <div class="footer-brand-wrap">
+      <a class="brand footer-brand" href="#accueil"><img src="logo-action-quebec.png" alt=""><span>ACTION <strong>QUÉBEC</strong></span></a>
+      <p>Une communauté québécoise de jeu de rôle sur ER:LC.</p>
     </div>
-
-    <div class="footer-bottom">
-        <span>© 2026 Action Québec. Tous droits réservés.</span>
-        <span>Communauté indépendante sur Roblox · ER:LC</span>
+    <div class="footer-links">
+      <a href="#apropos">À propos</a><a href="#departements">Départements</a><a href="#actualites">Actualités</a><a href="#galerie">Galerie</a><a href="#faq">FAQ</a><a href="https://discord.gg/NjFtgrnjKZ" target="_blank">Discord ↗</a>
     </div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Action Québec. Tous droits réservés.</span><span>Communauté indépendante sur Roblox · ER:LC</span></div>
 </footer>
-
 <script src="script.js"></script>
 </body>
 </html>
+EOF
