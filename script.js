@@ -1,4 +1,10 @@
-cat > script.js <<'EOF'
+if (window.location.search.includes("utm_source")) {
+  window.history.replaceState(
+    {},
+    document.title,
+    window.location.pathname + window.location.hash
+  );
+}
 // ACTION QUÉBEC — Navigation mobile
 
 const menuToggle = document.getElementById("menuToggle");
@@ -35,4 +41,3 @@ if (menuToggle && navLinks) {
     if (window.innerWidth > 760) closeMenu();
   });
 }
-EOF
